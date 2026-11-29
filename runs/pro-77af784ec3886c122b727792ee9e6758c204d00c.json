@@ -1,0 +1,125 @@
+{
+  "caseId": "pro-77af784ec3886c122b727792ee9e6758c204d00c",
+  "importedFrom": "vrd_mwwsi5nw1k5z431b5l43",
+  "boughtAt": "2026-11-26T00:04:05.636Z",
+  "policyRef": "agent-pretrade@0.3.0",
+  "wallMs": 6723,
+  "verdict": {
+    "findings": [
+      {
+        "check": "holder_count",
+        "status": "PASS",
+        "severity": 0,
+        "metric": "holders_count",
+        "value": 12,
+        "unit": "addresses",
+        "confidence": 0.7,
+        "sourceGroup": "telegraph-onchain-tx-lookup-miner.onrender.com",
+        "evidence": {
+          "minerId": "9002",
+          "signalHash": "0xb0eef74c517e90b75161083844526f857c54e5fdb04c52dea73a381aed0d8e23",
+          "receiptHash": "0x310d28f0841997887671cccd5fa1fe0403f96d31e54ed390fd0789ed9ba831ec"
+        },
+        "notes": [],
+        "adapterVersion": "0.2.0"
+      },
+      {
+        "check": "sanctions",
+        "status": "PASS",
+        "severity": 0,
+        "confidence": 0.3,
+        "sourceGroup": "13.237.89.59",
+        "evidence": {
+          "minerId": "78021",
+          "signalHash": "0x4cfe0f0bdc2cc3b0b40c8f1472459a29311f17f9171ad54db0805d29221eb23e",
+          "receiptHash": "0x4918b51897e64f0f935ef1124455b9a596eaceee1d4cb7749629c9eaef0b9519"
+        },
+        "notes": [
+          "address_matching_unverified",
+          "no_match"
+        ],
+        "adapterVersion": "0.3.0"
+      },
+      {
+        "check": "wash_trading",
+        "status": "WARN",
+        "severity": 0,
+        "confidence": 0.6,
+        "sourceGroup": "margyn.workers.dev",
+        "evidence": {
+          "minerId": "7378",
+          "signalHash": "0x9ee5b97e63b22ed3832199aac9889a3472fb8804ce75d2db2b7376d68a787f04",
+          "receiptHash": "0x6c3882cd3512a58e817712862da630df41b2b44bc00103e547af9f8c61f9cc35"
+        },
+        "notes": [
+          "label_inconclusive"
+        ],
+        "adapterVersion": "0.4.0"
+      },
+      {
+        "check": "liquidity_depth",
+        "status": "PASS",
+        "severity": 0,
+        "metric": "liquidity_usd",
+        "value": 2392005.97,
+        "unit": "USD",
+        "confidence": 0.7,
+        "sourceGroup": "margyn.workers.dev",
+        "evidence": {
+          "minerId": "7373",
+          "signalHash": "0x34e840f55f7d20ea1958bd3de74ac5383df3e3a504b28189529ae9fe923c94f4",
+          "receiptHash": "0x5dee1b00acef7759cc8d720afd4dfeca6e6d5574255f76b702504cf784ab0292"
+        },
+        "notes": [],
+        "adapterVersion": "0.5.0"
+      },
+      {
+        "check": "contract_audit",
+        "status": "PASS",
+        "severity": 0,
+        "confidence": 0.6,
+        "sourceGroup": "gopluslabs.io",
+        "evidence": {
+          "minerId": "200001",
+          "signalHash": "0xbacc47ca5a48d6635380174f19cf0d4e9a402ba5d771565863d423bcc65bf026",
+          "receiptHash": "0x2a6aa2e327608c8fd9ee7091fec52a1bdead1ebc21b3fcdfbd4d9db6e2a698d6"
+        },
+        "notes": [
+          "tax_not_reported"
+        ],
+        "adapterVersion": "0.6.0"
+      }
+    ],
+    "decision": {
+      "verdict": "ESCALATE",
+      "coverageBps": 10000
+    }
+  },
+  "purchases": [
+    {
+      "check": "contract_audit",
+      "amountUusdc": 10000,
+      "durationMs": 2289
+    },
+    {
+      "check": "holder_count",
+      "amountUusdc": 10000,
+      "durationMs": 6538
+    },
+    {
+      "check": "liquidity_depth",
+      "amountUusdc": 10000,
+      "durationMs": 4053
+    },
+    {
+      "check": "sanctions",
+      "amountUusdc": 10000,
+      "durationMs": 590
+    },
+    {
+      "check": "wash_trading",
+      "amountUusdc": 10000,
+      "durationMs": 1903
+    }
+  ]
+}
