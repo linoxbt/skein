@@ -1,0 +1,102 @@
+{
+  "caseId": "pro-e2271125d0afc2ba9c0e9ed40894a12aed3c3dc3",
+  "importedFrom": "vrd_mwydm3n753064n652339",
+  "boughtAt": "2026-11-27T02:42:45.908Z",
+  "policyRef": "agent-pretrade@0.3.0",
+  "wallMs": 4887,
+  "verdict": {
+    "findings": [
+      {
+        "check": "holder_count",
+        "status": "UNKNOWN",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "margyn.workers.dev",
+        "evidence": {
+          "minerId": "7302",
+          "signalHash": "0xdd928f0cedd9c314c8160d9b2ac878576678005ddcb9a682337467281536dd3e",
+          "receiptHash": "0xf41a42e1ef9a07a4285a94a7fc5461ac54311269f1ff034047b5bc82b9987eb8"
+        },
+        "notes": [
+          "missing_holders_count"
+        ],
+        "adapterVersion": "0.2.0"
+      },
+      {
+        "check": "sanctions",
+        "status": "PASS",
+        "severity": 0,
+        "confidence": 0.3,
+        "sourceGroup": "13.237.89.59",
+        "evidence": {
+          "minerId": "78021",
+          "signalHash": "0x48879afaeee7387857a20aac1167864048def204218fc1f079c3b4db0fe5cd9c",
+          "receiptHash": "0x11904e15dd46a788550e93ee49d10344148e96526fa4291b4480e3423f4271ed"
+        },
+        "notes": [
+          "address_matching_unverified",
+          "no_match"
+        ],
+        "adapterVersion": "0.3.0"
+      },
+      {
+        "check": "liquidity_depth",
+        "status": "PASS",
+        "severity": 0,
+        "metric": "liquidity_usd",
+        "value": 104897.71,
+        "unit": "USD",
+        "confidence": 0.7,
+        "sourceGroup": "margyn.workers.dev",
+        "evidence": {
+          "minerId": "7373",
+          "signalHash": "0x7321f6168b24586ead7f8768d9248a9e9a46d106d2c5806c7cef8b163744d590",
+          "receiptHash": "0x411c27913938af1bdb54b928d729a6f0fdafc015bc5a9ad5f52de2b70db53e08"
+        },
+        "notes": [],
+        "adapterVersion": "0.5.0"
+      },
+      {
+        "check": "contract_audit",
+        "status": "UNAVAILABLE",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "none",
+        "notes": [
+          "daily_cap_reached"
+        ]
+      },
+      {
+        "check": "wash_trading",
+        "status": "UNAVAILABLE",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "none",
+        "notes": [
+          "daily_cap_reached"
+        ]
+      }
+    ],
+    "decision": {
+      "verdict": "ABSTAIN",
+      "coverageBps": 3000
+    }
+  },
+  "purchases": [
+    {
+      "check": "holder_count",
+      "amountUusdc": 10000,
+      "durationMs": 1338
+    },
+    {
+      "check": "liquidity_depth",
+      "amountUusdc": 10000,
+      "durationMs": 3619
+    },
+    {
+      "check": "sanctions",
+      "amountUusdc": 10000,
+      "durationMs": 1037
+    }
+  ]
+}
