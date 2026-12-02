@@ -1,0 +1,119 @@
+{
+  "caseId": "pro-ba14c1f084a702126033b9660fe33916efb6459f",
+  "importedFrom": "vrd_mwzt5xkw5u3m4m0y3m1m",
+  "boughtAt": "2026-11-28T02:46:04.140Z",
+  "policyRef": "agent-pretrade@0.3.0",
+  "wallMs": 17431,
+  "verdict": {
+    "findings": [
+      {
+        "check": "holder_count",
+        "status": "UNKNOWN",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "margyn.workers.dev",
+        "evidence": {
+          "minerId": "7302",
+          "signalHash": "0x2d028e67067acb657118418c94f2580034366e9d81913b5adfa80fac5e337d01",
+          "receiptHash": "0xdf03462adbd01b8e956b3a052f248c22a5ddf812f41ba13ace69fcd492f96cb5"
+        },
+        "notes": [
+          "missing_holders_count"
+        ],
+        "adapterVersion": "0.2.0"
+      },
+      {
+        "check": "sanctions",
+        "status": "PASS",
+        "severity": 0,
+        "confidence": 0.3,
+        "sourceGroup": "13.237.89.59",
+        "evidence": {
+          "minerId": "78021",
+          "signalHash": "0x700a1705f4f178c5172321586a179eb06a45fae0a33f2a214d1b50a218a96ad2",
+          "receiptHash": "0xbcbae6c9f87d01ffec8c8b76b33d7cbc61e1fb8b92e2d2119381b13b60817dde"
+        },
+        "notes": [
+          "address_matching_unverified",
+          "no_match"
+        ],
+        "adapterVersion": "0.3.0"
+      },
+      {
+        "check": "wash_trading",
+        "status": "WARN",
+        "severity": 0,
+        "confidence": 0.6,
+        "sourceGroup": "margyn.workers.dev",
+        "evidence": {
+          "minerId": "7378",
+          "signalHash": "0x89e29996221d4d703970c59439a0d8ddbe1e6ef4264a6441287d455e0e038519",
+          "receiptHash": "0xe3167f4b9ade9bc4e2883f53e7d998dd0eb6fc6fc17d4dff88ca19d29c0a84e1"
+        },
+        "notes": [
+          "label_inconclusive"
+        ],
+        "adapterVersion": "0.4.0"
+      },
+      {
+        "check": "liquidity_depth",
+        "status": "ERROR",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "geckoterminal.com",
+        "evidence": {
+          "minerId": "72006"
+        },
+        "notes": [
+          "purchase_failed"
+        ],
+        "adapterVersion": "0.5.0"
+      },
+      {
+        "check": "contract_audit",
+        "status": "ERROR",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "gopluslabs.io",
+        "evidence": {
+          "minerId": "200001"
+        },
+        "notes": [
+          "purchase_failed"
+        ],
+        "adapterVersion": "0.6.0"
+      }
+    ],
+    "decision": {
+      "verdict": "ABSTAIN",
+      "coverageBps": 1500
+    }
+  },
+  "purchases": [
+    {
+      "check": "contract_audit",
+      "amountUusdc": 0,
+      "durationMs": 16003
+    },
+    {
+      "check": "holder_count",
+      "amountUusdc": 10000,
+      "durationMs": 1208
+    },
+    {
+      "check": "liquidity_depth",
+      "amountUusdc": 10000,
+      "durationMs": 1318
+    },
+    {
+      "check": "sanctions",
+      "amountUusdc": 10000,
+      "durationMs": 869
+    },
+    {
+      "check": "wash_trading",
+      "amountUusdc": 10000,
+      "durationMs": 2058
+    }
+  ]
+}

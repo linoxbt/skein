@@ -1,0 +1,102 @@
+{
+  "caseId": "pro-a1bbd3c6dd221be595f69690a60c21fd11c41c8e",
+  "importedFrom": "vrd_mwztbfq9486s613y453o",
+  "boughtAt": "2026-11-28T02:50:08.250Z",
+  "policyRef": "agent-pretrade@0.3.0",
+  "wallMs": 4750,
+  "verdict": {
+    "findings": [
+      {
+        "check": "holder_count",
+        "status": "PASS",
+        "severity": 0,
+        "metric": "holders_count",
+        "value": 15,
+        "unit": "addresses",
+        "confidence": 0.7,
+        "sourceGroup": "telegraph-onchain-tx-lookup-miner.onrender.com",
+        "evidence": {
+          "minerId": "9002",
+          "signalHash": "0x20b43385b2c3cb2e8132876c1e8fe1549355e5b0e2025f91c4d56257003ba00c",
+          "receiptHash": "0xdc84d86dc74b9771fe227cd2440afe21049ef9572425b7bfc959830ad2a81e5e"
+        },
+        "notes": [],
+        "adapterVersion": "0.2.0"
+      },
+      {
+        "check": "liquidity_depth",
+        "status": "PASS",
+        "severity": 0,
+        "metric": "liquidity_usd",
+        "value": 77305.81,
+        "unit": "USD",
+        "confidence": 0.7,
+        "sourceGroup": "margyn.workers.dev",
+        "evidence": {
+          "minerId": "7373",
+          "signalHash": "0x43bef181108c5d7c0b5d156aa1d642e62b6d7f1249fba220ee71ad3acf5ab3b9",
+          "receiptHash": "0x5575cd3b597fdc1af4a6f1a9eb2d1855e6d0bd1fc755d9460f812505fcb35bfb"
+        },
+        "notes": [],
+        "adapterVersion": "0.5.0"
+      },
+      {
+        "check": "contract_audit",
+        "status": "PASS",
+        "severity": 0,
+        "confidence": 0.6,
+        "sourceGroup": "gopluslabs.io",
+        "evidence": {
+          "minerId": "200001",
+          "signalHash": "0xfea0c6beb5f70a4433d83adb30dfb8666e88c00042fd59c1d0718a21269d2061",
+          "receiptHash": "0xc4fe5eb29829b63ee2a738beaff0c5bf56556d3fe2b5451900ae7d5ad4356666"
+        },
+        "notes": [
+          "tax_not_reported"
+        ],
+        "adapterVersion": "0.6.0"
+      },
+      {
+        "check": "sanctions",
+        "status": "UNAVAILABLE",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "none",
+        "notes": [
+          "daily_cap_reached"
+        ]
+      },
+      {
+        "check": "wash_trading",
+        "status": "UNAVAILABLE",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "none",
+        "notes": [
+          "daily_cap_reached"
+        ]
+      }
+    ],
+    "decision": {
+      "verdict": "ABSTAIN",
+      "coverageBps": 8500
+    }
+  },
+  "purchases": [
+    {
+      "check": "contract_audit",
+      "amountUusdc": 10000,
+      "durationMs": 1959
+    },
+    {
+      "check": "holder_count",
+      "amountUusdc": 10000,
+      "durationMs": 4410
+    },
+    {
+      "check": "liquidity_depth",
+      "amountUusdc": 10000,
+      "durationMs": 4545
+    }
+  ]
+}
