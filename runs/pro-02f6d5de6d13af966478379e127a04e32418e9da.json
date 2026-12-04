@@ -1,0 +1,100 @@
+{
+  "caseId": "pro-02f6d5de6d13af966478379e127a04e32418e9da",
+  "importedFrom": "vrd_mx4b2txu3u1f6y053x3w",
+  "boughtAt": "2026-12-01T06:18:25.396Z",
+  "policyRef": "agent-pretrade@0.3.0",
+  "wallMs": 5581,
+  "verdict": {
+    "findings": [
+      {
+        "check": "holder_count",
+        "status": "PASS",
+        "severity": 0,
+        "metric": "holders_count",
+        "value": 464,
+        "unit": "addresses",
+        "confidence": 0.7,
+        "sourceGroup": "telegraph-onchain-tx-lookup-miner.onrender.com",
+        "evidence": {
+          "minerId": "9002",
+          "signalHash": "0xe546177c535472eca929d909baa6ac6b6c195bf275e48198dee78d14226ecd51",
+          "receiptHash": "0x9cc3dd1560062bffc499b83ace96ea2056cfd786b82dc43568a8095a574bff4b"
+        },
+        "notes": [],
+        "adapterVersion": "0.2.0"
+      },
+      {
+        "check": "sanctions",
+        "status": "PASS",
+        "severity": 0,
+        "confidence": 0.3,
+        "sourceGroup": "13.237.89.59",
+        "evidence": {
+          "minerId": "78021",
+          "signalHash": "0x149cf2347ff869e3f9654b28ddd1d7723422c6c83b7f08ffd084cb29c60416d6",
+          "receiptHash": "0x8b844f26655bfd8d3d1cea536d5fde76d1c300e8bdceef045877a29bc252004c"
+        },
+        "notes": [
+          "address_matching_unverified",
+          "no_match"
+        ],
+        "adapterVersion": "0.3.0"
+      },
+      {
+        "check": "contract_audit",
+        "status": "PASS",
+        "severity": 0,
+        "confidence": 0.7,
+        "sourceGroup": "gopluslabs.io",
+        "evidence": {
+          "minerId": "200001",
+          "signalHash": "0xe0509b8a36c189ec2d5d535ccff7061558ea2708e29f8c389023ff8465d03497",
+          "receiptHash": "0x194695d99e54c606174080b413db32fa0cd5d2388fe89d16a8c64e04c5d5908d"
+        },
+        "notes": [],
+        "adapterVersion": "0.6.0"
+      },
+      {
+        "check": "liquidity_depth",
+        "status": "UNAVAILABLE",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "none",
+        "notes": [
+          "daily_cap_reached"
+        ]
+      },
+      {
+        "check": "wash_trading",
+        "status": "UNAVAILABLE",
+        "severity": 0,
+        "confidence": 0,
+        "sourceGroup": "none",
+        "notes": [
+          "daily_cap_reached"
+        ]
+      }
+    ],
+    "decision": {
+      "verdict": "ABSTAIN",
+      "coverageBps": 5500
+    }
+  },
+  "purchases": [
+    {
+      "check": "contract_audit",
+      "amountUusdc": 10000,
+      "durationMs": 2875
+    },
+    {
+      "check": "holder_count",
+      "amountUusdc": 10000,
+      "durationMs": 5238
+    },
+    {
+      "check": "sanctions",
+      "amountUusdc": 10000,
+      "durationMs": 1720
+    }
+  ]
+}
